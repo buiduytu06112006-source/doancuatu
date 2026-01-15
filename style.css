@@ -1,0 +1,1030 @@
+/* ==== RESET & BIẾN CHUNG ==== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Tìm đoạn này trong CSS của bạn và sửa lại */
+:root {
+    --max-width: 1200%;
+    /* Thay vì 1200px, dùng 95% để gần như full màn hình */
+    --accent: #b89a63;
+    --accent-soft: #f3cb53;
+    --muted: #f5f1ec;
+    --text: #140101;
+    --soft: #eee8e0;
+}
+
+/* Thêm đoạn này để các phần nền (đen/xám) chạy dài hết 100% màn hình */
+.topbar,
+.nav,
+.footer,
+.footer-contact {
+    width: 100% !important;
+}
+
+.wrap,
+.container {
+    max-width: var(--max-width) !important;
+    width: 100% !important;
+    margin: 0 auto !important;
+}
+
+body {
+    font-family: "Montserrat", system-ui, Arial, sans-serif;
+    color: var(--text);
+    background: #ffffff;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.muted {
+    color: #0e0303;
+    font-size: 14px;
+}
+
+.btn {
+    background: var(--accent);
+    color: #fff;
+    padding: 10px 16px;
+    border-radius: 8px;
+    display: inline-block;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* ==== THANH TOP GIỐNG ẢNH MẪU ==== */
+.top-bar {
+    background-color: #5C4033;
+    color: #fff;
+    font-size: 11px;
+    padding: 4px 0;
+}
+
+.top-bar .top-menu {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.top-bar .top-menu a {
+    color: #f7f7f7;
+    font-weight: 600;
+    padding: 2px 0;
+}
+
+.top-bar .top-menu a.active {
+    color: #ffffff;
+}
+
+/* ==== HEADER LOGO + TÌM KIẾM + HOTLINE ==== */
+.header {
+    background: #ebe9e9;
+    padding: 18px 0;
+}
+
+.header .logo img {
+    width: 80px;
+}
+
+.header .logo-text h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 24px;
+    margin-bottom: 2px;
+}
+
+.header .logo-text span {
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.search-bar input {
+    border-radius: 20px 0 0 20px;
+}
+
+.search-bar button {
+    border-radius: 0 20px 20px 0;
+    border-color: #ccc;
+}
+
+.hotline .phone-icon {
+    font-size: 30px;
+    margin-right: 8px;
+    color: goldenrod;
+}
+
+.phone-number {
+    font-size: 18px;
+    font-weight: 700;
+    color: red;
+}
+
+.cart {
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* ==== NAVBAR CHÍNH (DẢI ĐEN CHỮ VÀNG) ==== */
+.navbar.main-menu {
+    background-color: #ec0d0d !important;
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+.navbar.main-menu .navbar-nav {
+    gap: 4px;
+}
+
+.navbar.main-menu .nav-link {
+    color: #f5e79e !important;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 12px;
+    padding: 6px 18px;
+}
+
+.navbar.main-menu .nav-link.active,
+.navbar.main-menu .nav-link:hover {
+    color: #ffffff !important;
+    background-color: #3a3a3a;
+}
+
+/* TRANG CHỦ     */
+/* ==== HERO (ẢNH LỚN ĐẦU TRANG) ==== */
+.hero {
+    position: relative;
+    min-height: 360px;
+    background-image: url("img/anh container.png");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+}
+
+.hero .overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45));
+}
+
+.hero .hero-inner {
+    position: relative;
+    margin-left: auto;
+    margin-right: 40px;
+    margin-bottom: 40px;
+    max-width: 420px;
+    text-align: right;
+    color: #fff;
+    font-weight: 600;
+}
+
+.hero h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 26px;
+    margin-bottom: 12px;
+}
+
+.hero .btn {
+    background-color: var(--accent-soft);
+    color: #333;
+    border-radius: 20px;
+    padding: 8px 22px;
+}
+
+/* ==== KHỐI ICON DỊCH VỤ ==== */
+.features {
+    padding: 24px 0;
+    background: var(--muted);
+}
+
+.feat-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.feat {
+    text-align: center;
+}
+
+.feat .icon {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+/* ==== GIỚI THIỆU + ẢNH 4 BÌNH ==== */
+.about {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding: 36px 0 24px;
+}
+
+.about img {
+    width: 280px;
+    object-fit: cover;
+}
+
+.about-content h2 {
+    font-family: "Playfair Display", serif;
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+/* ==== DANH MỤC SẢN PHẨM ==== */
+h2.section {
+    font-family: "Playfair Display", serif;
+    color: #b59a75;
+    font-size: 22px;
+    margin: 10px 0 14px;
+}
+
+.categories {
+    padding-bottom: 10px;
+}
+
+.cat-row {
+    display: flex;
+    gap: 16px;
+}
+
+.cat {
+    flex: 1;
+    background: #fff;
+    border-radius: 10px;
+    padding: 6px 6px 10px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+    text-align: center;
+}
+
+.cat img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px; /* Tăng bo góc cho giống ảnh mẫu */
+}
+
+.section-divider {
+    height: 1px;
+    background: #e5dfd5;
+    margin: 20px 0;
+}
+
+/* ==== LƯỚI SẢN PHẨM MỚI ==== */
+.products {
+    padding: 10px 0 30px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.card {
+    background: #fff;
+    padding: 10px;
+    border-radius: 0;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    background: #f1ebe1;
+    border-radius: 8px; /* Thêm dòng này để bo góc ảnh sản phẩm */
+}
+.price {
+    color: var(--accent);
+    font-weight: 600;
+    margin-top: 6px;
+}
+
+/* ==========================================================================
+   CHỈNH TRANG BÀI VIẾT: CHỮ BÊN TRÁI - ẢNH BÊN PHẢI
+   (Chỉ áp dụng cho trang có class .article-container)
+   ========================================================================== */
+
+/* 1. Biến toàn bộ khung chứa thành một hàng ngang */
+.article-container {
+    display: flex !important;
+    flex-wrap: wrap !important;      /* Cho phép tiêu đề h2 nằm riêng 1 dòng ở trên */
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    gap: 30px !important;            /* Khoảng cách giữa chữ và ảnh */
+}
+
+/* 2. Tiêu đề h2 và các đoạn p lẻ vẫn nằm đầy 100% chiều ngang phía trên */
+.article-container h2, 
+.article-container > p {
+    flex: 0 0 100% !important;
+}
+
+/* 3. ÉP KHỐI CHỮ (TEXT-BLOCK) SANG TRÁI */
+.article-container .text-block {
+    flex: 0 0 55% !important;       /* Chiếm 55% chiều ngang bên trái */
+    width: 55% !important;
+    margin: 0 !important;
+}
+
+/* 4. ÉP KHỐI ẢNH (IMAGE-BLOCK) SANG PHẢI */
+.article-container .image-block {
+    flex: 0 0 40% !important;       /* Chiếm 40% chiều ngang bên phải */
+    width: 40% !important;
+    margin: 0 !important;
+    display: flex !important;
+    justify-content: flex-end !important;
+}
+
+/* Chỉnh ảnh tự co giãn theo khung bên phải */
+.article-container .image-block img {
+    width: 100% !important;
+    height: auto !important;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* 5. Tự động chuyển về dạng dọc khi xem trên điện thoại để không bị nát bố cục */
+@media (max-width: 768px) {
+    .article-container {
+        flex-direction: column !important;
+    }
+    .article-container .text-block, 
+    .article-container .image-block {
+        flex: 0 0 100% !important;
+        width: 100% !important;
+    }
+}
+
+/* ==== TRANG SẢN PHẨM (CATEGORY) ==== */
+.products-page {
+    background: #e5e5e5;
+}
+
+.products-page .wrap {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.products-page .topbar {
+    background: #5C4033;
+    border-bottom: 1px solid #444;
+    font-size: 13px;
+    padding: 8px 0;
+    color: #fff;
+}
+
+.products-page .topbar .wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.products-page .topbar .left {
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.products-page .topbar .top-menu a {
+    font-size: 12px;
+    text-transform: uppercase;
+    margin-left: 10px;
+    color: #f5f4f0;
+}
+
+.products-page .header {
+    background: #ffffff;
+    padding: 18px 0;
+}
+
+.products-page .header.wrap {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.products-page .brand {
+    display: flex;
+    align-items: center;
+}
+
+.products-page .logo {
+    width: 70px;
+    height: auto;
+    margin-right: 16px;
+}
+
+.products-page .brand-text h1 {
+    font-family: "Playfair Display", serif;
+    font-size: 24px;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.products-page .brand-text small {
+    color: #888;
+    font-weight: 600;
+}
+
+.products-page .search-area {
+    display: flex;
+    flex: 0 1 360px;
+    border: 1px solid #ddd;
+    background: #fff;
+}
+
+.products-page .search-area input {
+    border: none;
+    padding: 8px 10px;
+    width: 100%;
+    outline: none;
+    font-size: 13px;
+}
+
+.products-page .btn-search {
+    background: #fff;
+    border: none;
+    padding: 0 14px;
+    border-left: 1px solid #ddd;
+    cursor: pointer;
+}
+
+.products-page .contact {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+/* san pham */
+.products-page .phone-num {
+    color: rgb(220, 8, 12);
+    font-weight: 700;
+}
+
+.products-page .cart-icon {
+    font-size: 26px;
+}
+
+.products-page .nav {
+    background: #000;
+    display: flex;
+    padding: 0 24px;
+}
+
+.products-page .nav.wrap {
+    padding: 0;
+}
+
+.products-page .nav a {
+    color: #f1e4b3;
+    padding: 12px 24px;
+    font-size: 13px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.products-page .nav a.active,
+.products-page .nav a:hover {
+    color: #fff;
+    background: #333;
+}
+
+.products-page .breadcrumb {
+    font-size: 13px;
+    color: #666;
+    padding: 14px 0;
+}
+
+.products-page .main-area {
+    display: flex;
+    gap: 30px;
+    padding: 10px 0 40px;
+    background: #fdfdfd;
+}
+
+.products-page .sidebar {
+    flex: 0 0 260px;
+    border-right: 1px solid #e0e0e0;
+    padding-right: 12px;
+}
+
+.products-page .sidebar h3 {
+    font-size: 18px;
+    color: #b2965a;
+    margin: 18px 0 10px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 6px;
+}
+
+.products-page .menu {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 18px;
+    font-size: 14px;
+}
+
+.products-page .menu li {
+    padding: 6px 0;
+    border-bottom: 1px dotted #eee;
+    cursor: pointer;
+}
+
+.products-page .menu li.active {
+    color: #b2965a;
+    font-weight: 600;
+}
+
+.products-page .price-filter {
+    list-style: none;
+    padding-left: 0;
+    font-size: 13px;
+}
+
+.products-page .price-filter li {
+    margin-bottom: 6px;
+}
+
+.products-page .brand-filter input,
+.products-page .brand-filter select {
+    width: 100%;
+    padding: 6px 8px;
+    margin-bottom: 8px;
+    border: 1px solid #ddd;
+    font-size: 13px;
+}
+
+.products-page .content {
+    flex: 1;
+    padding-bottom: 10px;
+}
+
+.products-page .category-title {
+    font-family: "Playfair Display", serif;
+    font-size: 24px;
+    margin: 10px 0 10px;
+}
+
+.products-page .category-desc {
+    font-size: 13px;
+    line-height: 1.6;
+    margin-bottom: 16px;
+    text-align: justify;
+}
+
+.products-page .thumb-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.products-page .thumb-row img {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    background: #f5f5f5;
+}
+
+.products-page .toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    padding: 8px 10px;
+    border-top: 1px solid #eee;
+    border-bottom: 1px solid #eee;
+    margin-bottom: 16px;
+}
+
+.products-page .product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 26px 20px;
+}
+
+.products-page .product {
+    text-align: center;
+}
+
+.products-page .img-wrap {
+    background: #f9f9f9;
+    padding: 14px;
+    margin-bottom: 10px;
+    aspect-ratio: 3/4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.products-page .img-wrap img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    transition: 0.3s;
+}
+
+.products-page .product:hover img {
+    transform: scale(1.05);
+}
+
+.products-page .p-name {
+    font-size: 14px;
+    font-weight: 500;
+    height: 42px;
+    margin-bottom: 6px;
+    color: #444;
+    overflow: hidden;
+}
+
+.products-page .p-price {
+    color: #d32f2f;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.products-page .pagination {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.products-page .pagination a {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    color: #555;
+}
+
+.products-page .pagination a.current {
+    background: #b2965a;
+    color: #fff;
+    border-color: #b2965a;
+}
+
+/* ==== RESPONSIVE CHUNG ==== */
+@media (max-width: 1024px) {
+    .grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .feat-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 800px) {
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about img {
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .hero h1 {
+        font-size: 22px;
+    }
+
+    .feat-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 576px) {
+    .top-bar .top-menu {
+        gap: 12px;
+        font-size: 10px;
+    }
+
+    .hero {
+        min-height: 260px;
+    }
+
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .cat {
+        min-width: 0;
+    }
+}
+
+
+//* ==========================================================================
+PHẦN FIX CỨNG HEADER TRANG LIÊN HỆ - DÁN VÀO CUỐI FILE CSS==========================================================================*/
+
+/* 1. ÉP TOPBAR (Dải xám trên cùng) DÀN HÀNG NGANG */
+.products-page .topbar .wrap {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    flex-direction: row !important;
+    /* Buộc phải là hàng ngang */
+}
+
+/* 2. ÉP HEADER (Logo - Search - Hotline) DÀN HÀNG NGANG */
+.products-page .header.wrap {
+    display: flex !important;
+    flex-direction: row !important;
+    /* Ép Logo, Search, Hotline nằm ngang */
+    justify-content: space-between !important;
+    align-items: center !important;
+    background: #fff !important;
+    padding: 20px 0 !important;
+    width: 100% !important;
+    max-width: 1200px !important;
+}
+
+/* Fix kích thước Logo */
+.products-page .brand {
+    display: flex !important;
+    align-items: center !important;
+    flex: 0 0 auto !important;
+}
+
+.products-page .logo {
+    width: 80px !important;
+    height: auto !important;
+    margin-right: 15px !important;
+}
+
+/* Fix thanh tìm kiếm nằm giữa */
+.products-page .search-area {
+    display: flex !important;
+    flex: 0 1 500px !important;
+    /* Độ dài thanh tìm kiếm */
+    margin: 0 20px !important;
+    border: 1px solid #ccc !important;
+}
+
+/* Fix Hotline và Giỏ hàng nằm bên phải */
+.products-page .contact {
+    display: flex !important;
+    align-items: center !important;
+    gap: 20px !important;
+    flex: 0 0 auto !important;
+}
+
+/* 3. ÉP MENU (Dải đen) DÀN HÀNG NGANG */
+.products-page .nav.wrap {
+    display: flex !important;
+    flex-direction: row !important;
+    /* Ép các mục menu nằm ngang */
+    background: #000 !important;
+    padding: 0 !important;
+    list-style: none !important;
+}
+
+.products-page .nav a {
+    display: inline-block !important;
+    padding: 15px 20px !important;
+}
+
+/* 4. FIX FOOTER CHIA 4 CỘT (Không bị lộn xộn) */
+.footer-wrap {
+    display: grid !important;
+    grid-template-columns: repeat(4, 1fr) !important;
+    /* Chia chính xác 4 cột */
+    gap: 25px !important;
+    align-items: start !important;
+}
+
+/* Đảm bảo ảnh trong footer không bị quá to làm vỡ khung */
+.fb-post img,
+.map-container img {
+    max-width: 100% !important;
+    height: auto !important;
+}
+
+/* SỬA HEADER CHO GIỐNG NHAU */
+/* 1. Ép tất cả các trang dùng class .wrap hoặc .container rộng ra full màn hình */
+body.products-page .wrap,
+body.products-page .container,
+body.article-page .wrap,
+body.article-page .article-container {
+    max-width: 96% !important;
+    /* Rộng 96% màn hình để chừa lề nhỏ cho đẹp */
+    width: 100% !important;
+    margin: 0 auto !important;
+}
+
+/* 2. Sửa bố cục trang bài viết: Chữ bên trái, ảnh bên phải */
+/* Chỉ áp dụng khi body có cả 2 class hoặc class article-page */
+.article-page .content {
+    display: flex !important;
+    flex-direction: row !important;
+    /* Buộc nằm ngang */
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    gap: 40px !important;
+    margin-top: 20px;
+}
+
+.article-page .text-block {
+    width: 58% !important;
+    /* Chữ chiếm 58% chiều rộng */
+    flex: none !important;
+}
+
+.article-page .image-block {
+    width: 38% !important;
+    /* Ảnh chiếm 38% chiều rộng */
+    flex: none !important;
+    display: flex;
+    justify-content: flex-end;
+    /* Đẩy ảnh sát lề phải */
+}
+
+.article-page .image-block img {
+    width: 100% !important;
+    max-width: 600px;
+    /* Giới hạn ảnh không quá to */
+    height: auto !important;
+    border-radius: 5px;
+}
+
+/* 3. Đồng bộ Header trang bài viết giống trang sản phẩm */
+/* Đoạn này sửa lỗi nếu trang bài viết đang dùng cấu trúc cũ của Bootstrap */
+.article-page .header,
+.article-page .top-bar {
+    padding-left: 2% !important;
+    padding-right: 2% !important;
+}
+
+/* 4. Tăng số lượng cột sản phẩm khi màn hình Full (Tùy chọn) */
+@media (min-width: 1400px) {
+    .products-page .product-grid {
+        grid-template-columns: repeat(4, 1fr) !important;
+        /* Hiện 4 cột cho đỡ trống */
+    }
+}
+
+/* 5. Đảm bảo Responsive trên điện thoại không bị lỗi do ép ngang */
+@media (max-width: 768px) {
+    .article-page .content {
+        flex-direction: column !important;
+        /* Điện thoại thì quay về dọc */
+    }
+
+    .article-page .text-block,
+    .article-page .image-block {
+        width: 100% !important;
+    }
+}
+
+/* ==== BỔ SUNG: BỐ CỤC FOOTER 4 CỘT DÀN HÀNG NGANG (THEO MẪU) ==== */
+.footer-contact {
+    background-color: #000 !important;
+    padding: 40px 0 !important;
+}
+
+.footer-contact .footer-wrap {
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    gap: 30px !important;
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+}
+
+.footer-contact .footer-col {
+    flex: 1 !important;
+    color: #fff !important;
+}
+
+.footer-contact .footer-heading {
+    font-size: 18px !important;
+    margin-bottom: 20px !important;
+    border-bottom: 2px solid #fff;
+    display: inline-block;
+    padding-bottom: 5px;
+    font-weight: bold;
+}
+
+.footer-contact .footer-list {
+    list-style: none !important;
+    padding: 0 !important;
+}
+
+.footer-contact .footer-list li {
+    margin-bottom: 12px !important;
+}
+
+.footer-contact .footer-list li a {
+    color: #fff !important;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.footer-contact .info-line {
+    font-size: 14px !important;
+    margin-bottom: 8px !important;
+    line-height: 1.6;
+}
+
+.footer-contact .info-line strong {
+    color: #b89a63; /* Màu vàng nhấn cho các tiêu đề nhỏ */
+}
+
+@media (max-width: 992px) {
+    .footer-contact .footer-wrap {
+        flex-wrap: wrap !important;
+    }
+    .footer-contact .footer-col {
+        flex: 0 0 45% !important;
+        margin-bottom: 30px;
+    }
+}
+
+@media (max-width: 600px) {
+    .footer-contact .footer-col {
+        flex: 0 0 100% !important;
+    }
+}
+/* ==========================================
+   CẤU HÌNH FULL MÀN HÌNH CHO TẤT CẢ CÁC TRANG
+   ========================================== */
+
+/* 1. Thay đổi biến toàn cục để đạt độ rộng tối đa */
+:root {
+    --max-width: 100% !important; /* Ghi đè mọi giới hạn cũ thành 100% */
+}
+
+/* 2. Ép tất cả các khung bao ngoài (Container/Wrap) giãn hết cỡ */
+.container, 
+.wrap, 
+.article-container, 
+.footer-wrap,
+.header.wrap,
+.nav.wrap,
+.topbar .wrap {
+    max-width: 100% !important;
+    width: 100% !important;
+    padding-left: 20px !important;  /* Giữ lề nhỏ 20px để nội dung không dính sát mép màn hình */
+    padding-right: 20px !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+/* 3. Đảm bảo các thành phần nền (Header, Nav, Footer) luôn phủ kín chiều ngang */
+header, 
+nav, 
+footer, 
+.top-bar, 
+.header, 
+.main-menu, 
+.footer-contact {
+    width: 100% !important;
+}
+
+/* 4. Tối ưu lại lưới sản phẩm khi màn hình cực rộng */
+@media (min-width: 1200px) {
+    /* Tăng số cột sản phẩm trang chủ lên 5 cột thay vì 4 để không bị quá to */
+    .grid {
+        grid-template-columns: repeat(5, 1fr) !important;
+    }
+    
+    /* Tăng số cột trang danh sách sản phẩm lên 4 cột thay vì 3 */
+    .products-page .product-grid {
+        grid-template-columns: repeat(4, 1fr) !important;
+    }
+}
+
+/* 5. Tối ưu trang bài viết khi ở chế độ Full màn */
+.article-page .article-container {
+    max-width: 95% !important; /* Riêng bài viết nên chừa một chút lề để dễ đọc */
+    margin: 20px auto !important;
+}
